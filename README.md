@@ -147,3 +147,10 @@ Preliminary observations include:
 This project provided practical experience in transforming raw retail sales data into an interactive analytical dashboard using Microsoft Excel.
 
 It demonstrates the use of Excel and Power Query for data preparation, exploratory analysis and business performance visualization.
+
+
+## 📊 Dashboard Preview
+
+![Superstore Sales Dashboard](images/dashboard.png)
+
+
