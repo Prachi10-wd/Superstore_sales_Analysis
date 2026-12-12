@@ -151,6 +151,6 @@ It demonstrates the use of Excel and Power Query for data preparation, explorato
 
 ## 📊 Dashboard Preview
 
-![Superstore Sales Dashboard](images/dashboard.png)
+![Superstore Sales Dashboard](dashboard.png)
 
 
